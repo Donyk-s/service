@@ -31,9 +31,8 @@
             <use href="./img/Logo2.svg#surface1"></use>
           </svg>
         </div>
-     <!--  <div class="rowDirection">-->
-          <a class="phoneNumber" href="tel:+380730899928" rel="nofollow">073 089 9928</a>
-          <div class="icon_wrapper">
+        <a class="phoneNumber" href="tel:+380730899928" rel="nofollow">073 089 9928</a>
+        <div class="icon_wrapper">
           <div class="phoneBox">
             <a class="phoneLink" href="tel:+380730899928" rel="nofollow">
               <svg
@@ -76,8 +75,7 @@
               </svg>
             </a>
           </div>
-          </div>
-       <!--</div>--> 
+        </div>
         <button
           class="menu-button"
           type="button"
@@ -101,24 +99,85 @@
       <div class="nav_wrapper" id="nav">
         <nav>
           <ul class="navList">
-            <li><a href="#" class="nav_Link">Головна</a></li>
-            <li><a href="#" class="nav_Link">Послуги</a></li>
-            <li><a href="#" class="nav_Link">Контакти</a></li>
-            <li><a href="#" class="nav_Link">Статті</a></li>
-            <li><a href="#" class="nav_Link">Кейси</a></li>
+            <li><a href="#home" class="nav_Link">Головна</a></li>
+            <li><a href="#services" class="nav_Link">Послуги</a></li>
+            <li><a href="#about" class="nav_Link">Про нас</a></li>
+            <li><a href="#contacts" class="nav_Link">Контакти</a></li>
           </ul>
         </nav>
       </div>
     </header>
     <main>
-      <section class="hero">
+      <section class="hero" id="home">
         <div class="heroTextContainer">
           <h1 class="heroTitle">Системи контролю доступу</h1>
           <p class="heroText">Монтаж, налаштування, сервіс</p>
-          <a href="#" class="heroButton">Дізнатися більше</a>
+          <a href="#services" class="heroButton">Дізнатися більше</a>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="sectionContainer">
+          <p class="sectionEyebrow">Що ми робимо</p>
+          <h2 class="sectionTitle">Повний цикл роботи зі системами контролю доступу</h2>
+          <div class="servicesList">
+            <article class="serviceCard">
+              <span class="serviceNumber">01</span>
+              <h3>Монтаж</h3>
+              <p>Підбираємо обладнання та акуратно встановлюємо систему під конкретний об'єкт.</p>
+            </article>
+            <article class="serviceCard">
+              <span class="serviceNumber">02</span>
+              <h3>Налаштування</h3>
+              <p>Налаштовуємо доступ, користувачів, журнали подій і зручні сценарії роботи.</p>
+            </article>
+            <article class="serviceCard">
+              <span class="serviceNumber">03</span>
+              <h3>Сервіс</h3>
+              <p>Допомагаємо з обслуговуванням, діагностикою та подальшим розвитком системи.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="sectionContainer aboutContainer">
+          <div>
+            <p class="sectionEyebrow">Надійність і зрозумілий сервіс</p>
+            <h2 class="sectionTitle">Рішення для дому, офісу та бізнесу</h2>
+          </div>
+          <p class="aboutText">
+            Підбираємо рішення відповідно до ваших задач, пояснюємо кожен етап і допомагаємо після
+            запуску системи.
+          </p>
         </div>
       </section>
     </main>
+    <footer class="footer" id="contacts">
+      <div class="footerContainer">
+        <div class="footerBrand">
+          <p class="footerTitle">Сучасні системи контролю доступу</p>
+          <p class="footerDescription">Монтаж, налаштування та сервіс у Києві та області.</p>
+        </div>
+        <nav class="footerNav" aria-label="Навігація у футері">
+          <a href="#home">Головна</a>
+          <a href="#services">Послуги</a>
+          <a href="#about">Про нас</a>
+        </nav>
+        <div class="footerContacts">
+          <p class="footerLabel">Зв'яжіться з нами</p>
+          <p class="footerSchedule">Пн–Сб: 9:00–19:00</p>
+          <a href="tel:+380730899928">073 089 9928</a>
+          <div class="footerSocials">
+            <a href="https://t.me/DonCarlosX">Telegram</a>
+            <a href="viber://chat?number=%2B380730899928">Viber</a>
+          </div>
+        </div>
+      </div>
+      <div class="footerBottom">
+        <p>© 2026 Сучасні системи контролю доступу</p>
+      </div>
+    </footer>
     <script src="./burger-menu.js"></script>
   </body>
 </html>
