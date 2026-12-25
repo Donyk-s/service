@@ -24,6 +24,11 @@
   padding-bottom: 15px;
 }
 
+.brandTextContainer {
+  @include mixins.flex(row, center, center);
+  gap: 5px;
+}
+
 .company-name {
   font-weight: $font-weight-bold;
 }
@@ -58,6 +63,14 @@
 .logoBox {
   @include mixins.flex(row, center, center);
   @include mixins.size(60px);
+  transition:
+    transform 220ms ease,
+    color 220ms ease;
+
+  &:hover {
+    color: $third-color;
+    transform: scale(1.08) rotate(-3deg);
+  }
 }
 
 .phone,
@@ -244,6 +257,7 @@
     width: auto;
     background-color: transparent;
     font-size: clamp(17px, 1.55vw, 21px);
+    gap: 16px;
   }
 
   .company-name {
@@ -257,11 +271,11 @@
   }
 
   .icon {
-    @include mixins.size(140px, auto);
+    @include mixins.size(96px, auto);
   }
 
   .logoBox {
-    @include mixins.size(84px);
+    @include mixins.size(96px);
   }
 
   .phoneNumber {
@@ -303,7 +317,6 @@
     padding: 0;
   }
 
-  .icon:hover,
   .phone:hover {
     color: $third-color;
   }
