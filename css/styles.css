@@ -47,7 +47,7 @@ body {
   text-align: center;
   background-color: #D3D3C6;
   box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-  max-width: 1440px;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -61,7 +61,6 @@ body {
   text-transform: uppercase;
   font-size: 12px;
   background-color: #F9F8D5;
-  padding: 10px 0;
   gap: 5px;
   padding-top: 15px;
   padding-bottom: 15px;
@@ -111,12 +110,6 @@ body {
   height: 60px;
 }
 
-/*
-.rowDirection {
-  @include mixins.flex(row, flex-start, center);
-  gap: 20px;
-}
-*/
 .phone,
 .telegramPicture,
 .viberPicture {
@@ -298,7 +291,7 @@ body {
     flex-direction: row;
     width: auto;
     background-color: transparent;
-    font-size: clamp(14px, 1.5vw, 16px);
+    font-size: clamp(17px, 1.55vw, 21px);
   }
   .company-name {
     display: inline;
@@ -306,6 +299,28 @@ body {
   }
   .phoneLine {
     width: auto;
+    gap: 24px;
+  }
+  .icon {
+    width: 140px;
+    height: auto;
+  }
+  .logoBox {
+    width: 84px;
+    height: 84px;
+  }
+  .phoneNumber {
+    font-weight: 700;
+  }
+  .telegramPicture,
+  .viberPicture {
+    width: 28px;
+    height: 28px;
+  }
+  .telegramBox,
+  .viberBox {
+    width: 32px;
+    height: 32px;
   }
   .menu-button {
     display: none;
@@ -324,7 +339,7 @@ body {
     gap: 20px;
   }
   .nav_Link {
-    font-size: 16px;
+    font-size: clamp(17px, 1.55vw, 21px);
     width: auto;
     padding: 0;
   }
@@ -337,24 +352,59 @@ body {
   background-color: #D3D3C6;
   background-image: linear-gradient(to right, rgba(47, 48, 58, 0.4), rgba(47, 48, 58, 0.4)), url("../img/768_background_hero@1x.webp");
   width: 100%;
-  height: 100vh;
+  min-height: clamp(480px, 82svh, 760px);
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
   margin-left: auto;
   margin-right: auto;
+  display: flex;
+  align-items: center;
+  color: #F9F8D5;
+  font-family: "Roboto", sans-serif;
 }
+
+.heroTextContainer {
+  width: min(100%, 760px);
+  padding: clamp(32px, 8vw, 96px);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.heroTitle {
+  max-width: 680px;
+  font-size: clamp(36px, 6vw, 72px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.heroText {
+  font-size: clamp(18px, 2.5vw, 28px);
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+.heroButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 24px;
+  background-color: #F9F8D5;
+  color: #585C69;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: background-color 200ms ease, transform 200ms ease;
+}
+.heroButton:hover, .heroButton:focus-visible {
+  background-color: #fff;
+  transform: translateY(-2px);
+}
+
 @media (max-width: 320px) {
   .hero {
     background-image: linear-gradient(to right, rgba(47, 48, 58, 0.4), rgba(47, 48, 58, 0.4)), url("../img/360_background_hero@1x.webp");
-    display: flex;
     justify-content: center;
-    align-items: center;
     text-align: center;
-    color: #D3D3C6;
-    font-family: "Roboto", sans-serif;
-    font-size: 24px;
-    font-weight: 700;
   }
 }
 @media (max-width: 320px) and (-webkit-min-device-pixel-ratio: 2), (max-width: 320px) and (min-resolution: 192dpi) {
@@ -400,6 +450,191 @@ body {
 @media (min-width: 1025px) and (-webkit-min-device-pixel-ratio: 2), (min-width: 1025px) and (min-resolution: 192dpi) {
   .hero {
     background-image: linear-gradient(to right, rgba(47, 48, 58, 0.4), rgba(47, 48, 58, 0.4)), url("../img/Big_background_hero@2x.webp");
+  }
+}
+
+.sectionContainer {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+}
+
+.services,
+.about {
+  padding: clamp(64px, 9vw, 112px) 0;
+}
+
+.services {
+  background-color: #fff;
+}
+
+.sectionEyebrow {
+  color: #777b86;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.sectionTitle {
+  max-width: 760px;
+  color: #585C69;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.servicesList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.serviceCard {
+  min-height: 240px;
+  padding: clamp(24px, 4vw, 36px);
+  background-color: #D3D3C6;
+  border-radius: 8px;
+}
+
+.serviceNumber {
+  display: block;
+  color: #777b86;
+  font-size: 14px;
+  margin-bottom: 44px;
+}
+
+.serviceCard h3 {
+  color: #585C69;
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+
+.serviceCard p {
+  color: #555a66;
+  line-height: 1.65;
+}
+
+.about {
+  background-color: #585C69;
+}
+
+.aboutContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: clamp(32px, 7vw, 96px);
+  align-items: end;
+}
+
+.about .sectionEyebrow,
+.about .sectionTitle,
+.aboutText {
+  color: #F9F8D5;
+}
+
+.about .sectionTitle {
+  margin-bottom: 0;
+}
+
+.aboutText {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .servicesList {
+    grid-template-columns: 1fr;
+  }
+  .serviceCard {
+    min-height: auto;
+  }
+  .serviceNumber {
+    margin-bottom: 28px;
+  }
+  .aboutContainer {
+    grid-template-columns: 1fr;
+  }
+}
+.footer {
+  background-color: #2f303a;
+  color: #F9F8D5;
+}
+
+.footerContainer {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+  padding: 64px 0;
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr 1fr;
+  gap: clamp(32px, 7vw, 96px);
+}
+
+.footerTitle {
+  max-width: 380px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.footerDescription,
+.footerLabel,
+.footerSchedule {
+  color: #c9cbd1;
+  line-height: 1.6;
+}
+
+.footerNav,
+.footerContacts,
+.footerSocials {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footerNav a,
+.footerContacts a {
+  color: #F9F8D5;
+  width: fit-content;
+}
+.footerNav a:hover, .footerNav a:focus-visible,
+.footerContacts a:hover,
+.footerContacts a:focus-visible {
+  text-decoration: underline;
+}
+
+.footerContacts {
+  align-items: flex-start;
+}
+
+.footerLabel {
+  margin-bottom: 2px;
+}
+
+.footerSchedule {
+  color: #F9F8D5;
+  font-weight: 700;
+}
+
+.footerSocials {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.footerBottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 22px 20px;
+  text-align: center;
+  color: #c9cbd1;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .footerContainer {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 }
 

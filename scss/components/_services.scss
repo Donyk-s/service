@@ -1,0 +1,107 @@
+@use '../abstracts/variables' as *;
+
+.sectionContainer {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+}
+
+.services,
+.about {
+  padding: clamp(64px, 9vw, 112px) 0;
+}
+
+.services {
+  background-color: #fff;
+}
+
+.sectionEyebrow {
+  color: #777b86;
+  font-size: 14px;
+  font-weight: $font-weight-bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.sectionTitle {
+  max-width: 760px;
+  color: $secondary-color;
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1.15;
+  margin-bottom: clamp(36px, 5vw, 56px);
+}
+
+.servicesList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.serviceCard {
+  min-height: 240px;
+  padding: clamp(24px, 4vw, 36px);
+  background-color: $primary-color;
+  border-radius: 8px;
+}
+
+.serviceNumber {
+  display: block;
+  color: #777b86;
+  font-size: 14px;
+  margin-bottom: 44px;
+}
+
+.serviceCard h3 {
+  color: $secondary-color;
+  font-size: 24px;
+  margin-bottom: 14px;
+}
+
+.serviceCard p {
+  color: #555a66;
+  line-height: 1.65;
+}
+
+.about {
+  background-color: $secondary-color;
+}
+
+.aboutContainer {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: clamp(32px, 7vw, 96px);
+  align-items: end;
+}
+
+.about .sectionEyebrow,
+.about .sectionTitle,
+.aboutText {
+  color: $third-color;
+}
+
+.about .sectionTitle {
+  margin-bottom: 0;
+}
+
+.aboutText {
+  font-size: clamp(18px, 2vw, 22px);
+  line-height: 1.65;
+}
+
+@media (max-width: $breakpoint-tablet) {
+  .servicesList {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    min-height: auto;
+  }
+
+  .serviceNumber {
+    margin-bottom: 28px;
+  }
+
+  .aboutContainer {
+    grid-template-columns: 1fr;
+  }
+}

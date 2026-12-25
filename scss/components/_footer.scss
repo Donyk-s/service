@@ -1,0 +1,84 @@
+@use '../abstracts/variables' as *;
+
+.footer {
+  background-color: #2f303a;
+  color: $third-color;
+}
+
+.footerContainer {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+  padding: 64px 0;
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr 1fr;
+  gap: clamp(32px, 7vw, 96px);
+}
+
+.footerTitle {
+  max-width: 380px;
+  font-size: 24px;
+  font-weight: $font-weight-bold;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.footerDescription,
+.footerLabel,
+.footerSchedule {
+  color: #c9cbd1;
+  line-height: 1.6;
+}
+
+.footerNav,
+.footerContacts,
+.footerSocials {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footerNav a,
+.footerContacts a {
+  color: $third-color;
+  width: fit-content;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+.footerContacts {
+  align-items: flex-start;
+}
+
+.footerLabel {
+  margin-bottom: 2px;
+}
+
+.footerSchedule {
+  color: $third-color;
+  font-weight: $font-weight-bold;
+}
+
+.footerSocials {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.footerBottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 22px 20px;
+  text-align: center;
+  color: #c9cbd1;
+  font-size: 14px;
+}
+
+@media (max-width: $breakpoint-tablet) {
+  .footerContainer {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
