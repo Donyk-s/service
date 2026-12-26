@@ -505,16 +505,61 @@ body {
 
 .serviceCard {
   min-height: 240px;
-  padding: clamp(24px, 4vw, 36px);
   background-color: #D3D3C6;
   border-radius: 8px;
+  overflow: hidden;
+}
+
+.serviceImageFrame {
+  width: 100%;
+  aspect-ratio: 16/5;
+  overflow: hidden;
+}
+
+.serviceImageFrame--mount {
+  aspect-ratio: 16/5;
+}
+
+.serviceImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.serviceImage--mount {
+  object-position: 50% 60%;
+}
+
+.serviceImage--settings {
+  object-position: 80% 50%;
+}
+
+.serviceImage--service {
+  object-position: center;
+}
+
+.serviceCardContent {
+  padding: clamp(24px, 4vw, 36px);
+}
+
+.serviceCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 44px;
+}
+
+.serviceIcon {
+  width: 32px;
+  height: 32px;
+  color: #585C69;
 }
 
 .serviceNumber {
-  display: block;
   color: #777b86;
   font-size: 14px;
-  margin-bottom: 44px;
 }
 
 .serviceCard h3 {
@@ -561,7 +606,7 @@ body {
   .serviceCard {
     min-height: auto;
   }
-  .serviceNumber {
+  .serviceCardHeader {
     margin-bottom: 28px;
   }
   .aboutContainer {
