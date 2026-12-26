@@ -74,6 +74,10 @@ body {
   gap: 5px;
 }
 
+.brandShortName {
+  display: none;
+}
+
 .company-name {
   font-weight: 700;
 }
@@ -201,6 +205,10 @@ body {
   padding: 0;
 }
 
+.mobileContactLink {
+  display: none;
+}
+
 .nav_Link {
   font-weight: 700;
   color: #585C69;
@@ -227,12 +235,50 @@ body {
   }
   .phoneBox,
   .telegramBox,
-  .viberBox,
-  .logoBox {
+  .viberBox {
     display: none;
   }
   .phoneNumber {
     font-size: 20px;
+  }
+  .phoneLine {
+    justify-content: center;
+    gap: 24px;
+  }
+}
+@media (max-width: 480px) {
+  .headerTextContainer {
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+  .logoBox {
+    display: flex;
+    width: 40px;
+    height: 40px;
+  }
+  .icon {
+    width: 40px;
+    height: auto;
+  }
+  .brandTextContainer {
+    justify-content: flex-start;
+  }
+  .brandShortName {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .company-name {
+    display: none;
+  }
+  .phoneBox,
+  .telegramBox,
+  .viberBox {
+    display: none;
+  }
+  .mobileContactLink {
+    display: block;
   }
 }
 @media (min-width: 321px) and (max-width: 480px) {
@@ -250,8 +296,12 @@ body {
     align-items: center;
     justify-content: space-evenly;
   }
-  .logoBox {
-    display: none;
+  .headerTextContainer {
+    justify-content: flex-start;
+  }
+  .phoneLine {
+    justify-content: center;
+    gap: 24px;
   }
   .phoneNumber {
     font-size: 23px;
@@ -266,7 +316,8 @@ body {
     width: 100%;
     display: flex;
     align-items: center;
-    justify-content: space-evenly;
+    justify-content: center;
+    gap: 24px;
   }
   .headerTextContainer {
     display: flex;
@@ -279,8 +330,12 @@ body {
   .phoneLine {
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    gap: 24px;
+  }
+  .phoneBox {
+    display: none;
   }
   .nav_wrapper {
     display: none;
