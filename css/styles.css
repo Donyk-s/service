@@ -774,5 +774,440 @@ html.menu-open body {
     gap: 36px;
   }
 }
+.aboutPage {
+  background-color: #fff;
+  color: #585C69;
+}
+
+.aboutPageContainer {
+  width: min(100% - 40px, 1180px);
+  margin: 0 auto;
+}
+
+.aboutHero,
+.aboutSection,
+.aboutContact {
+  padding: 64px 0;
+  scroll-margin-top: 24px;
+}
+
+.aboutHero {
+  background-color: #D3D3C6;
+}
+
+.aboutEyebrow {
+  color: #777b86;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.aboutHeroTitle,
+.aboutSectionTitle {
+  font-size: clamp(30px, 8vw, 44px);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.aboutHeroText,
+.aboutLead {
+  line-height: 1.65;
+  margin-bottom: 28px;
+}
+
+.aboutHeroActions,
+.aboutContactActions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.aboutPrimaryButton,
+.aboutSecondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 20px;
+  border: 1px solid #585C69;
+  border-radius: 4px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.aboutPrimaryButton {
+  background-color: #585C69;
+  color: #F9F8D5;
+}
+
+.aboutSecondaryButton {
+  color: #585C69;
+}
+
+.aboutPlaceholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 24px;
+  border: 2px dashed #9a9da5;
+  border-radius: 8px;
+  background-color: #f2f2ee;
+  color: #777b86;
+  text-align: center;
+}
+
+.aboutHeroPicture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.aboutHeroImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aboutAnchorNav {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 16px 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #deded8;
+  scrollbar-width: none;
+}
+.aboutAnchorNav::-webkit-scrollbar {
+  display: none;
+}
+.aboutAnchorNav a {
+  flex: 0 0 auto;
+  color: #585C69;
+  font-weight: 700;
+}
+
+.aboutContactForm {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+.aboutContactForm label {
+  display: grid;
+  gap: 8px;
+  color: #585C69;
+  font-weight: 700;
+}
+.aboutContactForm input,
+.aboutContactForm select,
+.aboutContactForm textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b8bac0;
+  border-radius: 4px;
+  background-color: #fff;
+  color: #585C69;
+  font: inherit;
+}
+.aboutContactForm textarea {
+  resize: vertical;
+}
+.aboutContactForm button {
+  width: 100%;
+  cursor: pointer;
+}
+.aboutContactForm button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.aboutContactForm .aboutFormConsent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-weight: 400;
+}
+.aboutContactForm .aboutFormConsent input {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+}
+
+.aboutContactForm .aboutFormHoneypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.aboutFormStatus {
+  min-height: 24px;
+  color: #585C69;
+  line-height: 1.5;
+}
+
+.aboutSection--soft {
+  background-color: #f2f2ee;
+}
+
+.aboutSection--dark {
+  background-color: #585C69;
+  color: #F9F8D5;
+}
+.aboutSection--dark .aboutEyebrow,
+.aboutSection--dark .aboutSectionTitle {
+  color: #F9F8D5;
+}
+
+.aboutContentPicture {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/2;
+  overflow: hidden;
+  border-radius: 8px;
+  margin: 28px 0;
+}
+
+.aboutContentImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aboutTextBlock {
+  display: grid;
+  gap: 16px;
+  line-height: 1.65;
+}
+
+.aboutProcessList,
+.aboutObjectGrid,
+.aboutAdvantagesGrid {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.aboutProcessList {
+  list-style: none;
+}
+.aboutProcessList li,
+.aboutProcessList article {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #deded8;
+  border-radius: 8px;
+}
+.aboutProcessList .aboutProcessCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.aboutProcessList .aboutProcessIcon {
+  width: 32px;
+  height: 32px;
+  color: #585C69;
+}
+.aboutProcessList span {
+  color: #777b86;
+  font-size: 14px;
+}
+.aboutProcessList h3,
+.aboutProcessList article h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.aboutProcessList p,
+.aboutProcessList article p {
+  line-height: 1.65;
+}
+
+.aboutObjectGrid {
+  list-style: none;
+}
+.aboutObjectGrid li {
+  padding: 24px;
+  border: 1px solid #deded8;
+  border-radius: 8px;
+}
+.aboutObjectGrid li .aboutObjectCardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.aboutObjectGrid li .aboutObjectIcon {
+  width: 32px;
+  height: 32px;
+  color: #585C69;
+}
+.aboutObjectGrid li span {
+  color: #777b86;
+  font-size: 14px;
+}
+.aboutObjectGrid h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.aboutObjectGrid p {
+  line-height: 1.65;
+}
+
+.aboutAdvantagesGrid {
+  list-style: none;
+}
+.aboutAdvantagesGrid li {
+  padding: 24px;
+  border: 1px solid rgba(249, 248, 213, 0.35);
+  border-radius: 8px;
+}
+.aboutAdvantagesGrid li h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.aboutAdvantagesGrid li p {
+  line-height: 1.65;
+}
+
+.aboutWorksSlider {
+  position: relative;
+}
+
+.aboutSliderViewport {
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #f2f2ee;
+  touch-action: pan-y;
+}
+
+.aboutSliderTrack {
+  display: flex;
+  transition: transform 320ms ease;
+  will-change: transform;
+}
+
+.aboutSliderSlide {
+  flex: 0 0 100%;
+  margin: 0;
+}
+
+.aboutSliderSlide picture,
+.aboutSliderSlide img {
+  display: block;
+  width: 100%;
+}
+
+.aboutSliderSlide img {
+  aspect-ratio: 3/2;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aboutSliderSlide figcaption {
+  padding: 14px 16px;
+  background-color: #fff;
+  color: #585C69;
+  font-size: 14px;
+  text-align: center;
+}
+
+.aboutSliderControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.aboutSliderButton {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #deded8;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #585C69;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.aboutSliderStatus {
+  color: #777b86;
+  font-size: 14px;
+}
+
+.aboutSliderDots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.aboutSliderDots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: #c7c8cc;
+  cursor: pointer;
+}
+.aboutSliderDots button[aria-current=true] {
+  background-color: #585C69;
+}
+
+.aboutContact {
+  background-color: #D3D3C6;
+}
+.aboutContact .aboutSectionTitle {
+  margin-bottom: 16px;
+}
+
+@media (min-width: 481px) {
+  .aboutHeroActions,
+  .aboutContactActions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .aboutProcessList,
+  .aboutObjectGrid,
+  .aboutAdvantagesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 769px) {
+  .aboutProcessList,
+  .aboutObjectGrid,
+  .aboutAdvantagesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .aboutSliderSlide--two img {
+    object-position: center 20%;
+  }
+  .aboutSliderSlide--three img {
+    object-position: center 15%;
+  }
+}
+@media (min-width: 1025px) {
+  .aboutSliderSlide--two img {
+    object-position: center 20%;
+  }
+  .aboutSliderSlide--three img {
+    object-position: center 15%;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
