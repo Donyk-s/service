@@ -98,6 +98,8 @@ module.exports = async function handler(req, res) {
   }
 
   if (!telegramResponse.ok) {
+    const telegramError = await telegramResponse.text();
+    console.error('Telegram API error:', telegramError);
     res.status(502).json({ error: 'Telegram не прийняв заявку.' });
     return;
   }
