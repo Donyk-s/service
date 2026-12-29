@@ -1209,5 +1209,76 @@ html.menu-open body {
     object-position: center 15%;
   }
 }
+.contactHero {
+  padding: 72px 0 36px;
+  background: #f3f4f1;
+}
+
+.contactDetails {
+  padding: 32px 0 72px;
+  background: #f3f4f1;
+}
+
+.contactGrid {
+  display: grid;
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.contactCard {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #d9ded7;
+  border-radius: 12px;
+}
+
+.contactCardLabel {
+  margin: 0 0 8px;
+  color: #5f685d;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.contactCardValue {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #173320;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.contactInfoGrid {
+  display: grid;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.contactUsefulInfo {
+  padding: 24px;
+  background: #fff;
+  border-radius: 12px;
+}
+
+.contactMap {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.contactMapFrame {
+  display: block;
+  width: 100%;
+  height: 420px;
+  border: 0;
+}
+
+@media (min-width: 481px) {
+  .contactGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .contactInfoGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
 
 /*# sourceMappingURL=styles.css.map */
