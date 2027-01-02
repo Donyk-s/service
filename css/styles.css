@@ -1290,54 +1290,58 @@ html.menu-open body {
   background: #fff;
 }
 
-.servicesPageCard {
+.servicesGrid {
   display: grid;
-  overflow: hidden;
-  margin-bottom: 32px;
-  background: #f3f4f1;
-  border-radius: 12px;
+  gap: 16px;
+  margin-top: 32px;
 }
 
-.servicesPageCardMedia {
-  min-height: 280px;
-}
-
-.servicesPageCardMedia img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.servicesPageCardContent {
+.servicesGridCard {
+  display: flex;
+  flex-direction: column;
+  min-height: 260px;
   padding: 28px;
+  background: #f3f4f1;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #585C69;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
-.servicesPageNumber {
+.servicesGridCard:hover,
+.servicesGridCard:focus-visible {
+  background: #e9ece7;
+  border-color: #aeb8b1;
+  transform: translateY(-3px);
+}
+
+.servicesGridCard:focus-visible {
+  outline: 3px solid #2d6555;
+  outline-offset: 3px;
+}
+
+.servicesGridNumber {
   color: #777b86;
   font-size: 14px;
-  margin-bottom: 12px;
-}
-
-.servicesPageCard h2 {
-  color: #585C69;
-  font-size: clamp(26px, 4vw, 38px);
-  line-height: 1.15;
   margin-bottom: 20px;
 }
 
-.servicesPageCardContent > p:not(.servicesPageNumber) {
+.servicesGridCard h3 {
+  font-size: clamp(22px, 3vw, 28px);
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.servicesGridCard p {
   line-height: 1.65;
-  margin-bottom: 20px;
+  margin-bottom: 24px;
 }
 
-.servicesPageDetailsList {
-  padding-left: 20px;
-  line-height: 1.7;
-}
-
-.servicesPageDetailsList li {
-  margin-bottom: 8px;
+.servicesGridLink {
+  color: #2d6555;
+  font-weight: 700;
+  margin-top: auto;
 }
 
 .servicesPageProcess {
@@ -1391,19 +1395,18 @@ html.menu-open body {
   .servicesPageProcessGrid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 @media (min-width: 769px) {
-  .servicesPageCard {
-    grid-template-columns: 1fr 1fr;
-  }
-  .servicesPageCard:nth-child(even) .servicesPageCardMedia {
-    order: 2;
-  }
-  .servicesPageCardContent {
-    padding: 48px;
-  }
   .servicesPageProcessGrid {
     grid-template-columns: repeat(4, 1fr);
+  }
+}
+@media (min-width: 1025px) {
+  .servicesGrid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
